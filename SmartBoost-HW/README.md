@@ -14,7 +14,6 @@ change at the hottest core), and works in three phases:
 2. **Boost:** there is thermal headroom, so raise the core with the highest boostability.
 3. **Swap:** there is no headroom, so raise one core and lower another when the net result is a gain.
 
-> **Status:** work in progress. The policy has not yet been validated in this repository layout.
 
 ## What is in this repository
 
