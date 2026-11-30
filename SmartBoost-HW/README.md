@@ -1,6 +1,6 @@
 ﻿# SmartBoost-HW for ARDiS
 
-SmartBoost-HW is a model-based DVFS policy (SmartBoost on real hardware) for
+SmartBoost-HW is a ML-based DVFS policy (SmartBoost on real hardware) for
 [ARDiS](https://github.com/Chair-for-Embedded-Systems/ARDiS). It keeps the chip below a
 temperature limit while maximising performance, using two learned forecasters:
 
